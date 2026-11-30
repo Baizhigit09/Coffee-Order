@@ -50,9 +50,9 @@ public class OrderController {
         return orderService.updateStatus(id, request.status());
     }
 
-    private boolean isAdmin(Authentication authentication) {
-        return authentication.getAuthorities().stream()
-                .anyMatch(a -> a.getAuthority().equals("ROLE_ADMIN"));
-    }
+//    private boolean isAdmin(Authentication authentication) {
+//        return authentication.getAuthorities().stream()
+//                .anyMatch(a -> a.getAuthority().equals("ROLE_ADMIN"));
+//    }
 
 }
