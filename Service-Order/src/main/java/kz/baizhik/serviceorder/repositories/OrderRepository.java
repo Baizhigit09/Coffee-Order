@@ -15,5 +15,4 @@ public interface OrderRepository extends JpaRepository<Order, Long> {
     @EntityGraph(attributePaths = "items")
     Optional<Order> findById(Long id);
 
-    Long id(Long id);
 }

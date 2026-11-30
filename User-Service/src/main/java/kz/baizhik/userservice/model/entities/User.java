@@ -39,10 +39,10 @@ public class User {
     @Column(nullable = false, length = 20)
     private Role role = Role.USER;
 
-    @PrePersist
-    protected void onCreate() {
-        this.createdAt = LocalDateTime.now();
-    }
+//    @PrePersist
+//    protected void onCreate() {
+//        this.createdAt = LocalDateTime.now();
+//    }
 
 
 }

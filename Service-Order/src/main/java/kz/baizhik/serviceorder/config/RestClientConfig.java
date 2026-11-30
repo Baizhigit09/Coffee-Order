@@ -14,7 +14,7 @@ public class RestClientConfig {
 
     @Bean
     public RestClient RestClientConfig(
-            @Value("${menu.service.url") String baseUrl,
+            @Value("${menu.service.url}") String baseUrl,
             @Value("${menu.client.connect-timeout-ms}") long connectTimeoutMs,
             @Value("${menu.client.read-timeout-ms}") long readTimeoutMs) {
 

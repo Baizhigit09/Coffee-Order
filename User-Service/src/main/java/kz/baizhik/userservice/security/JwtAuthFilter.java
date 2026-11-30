@@ -25,7 +25,7 @@ public class JwtAuthFilter extends OncePerRequestFilter {
                                     FilterChain filterChain)
             throws ServletException, IOException {
         String header = request.getHeader("Authorization");
-        logger.warn("JWT FILTER: " + request.getRequestURI() + ", header = " + header);
+//        logger.warn("JWT FILTER: " + request.getRequestURI() + ", header = " + header);
 
         if (header != null && header.startsWith("Bearer ")) {
             try {

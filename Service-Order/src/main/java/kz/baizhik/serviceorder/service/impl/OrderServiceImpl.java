@@ -30,6 +30,7 @@ public class OrderServiceImpl implements OrderService {
     private final OrderMapper mapper;
 
     @Override
+    @Transactional
     public OrderResponseDTO create(Long userId, OrderRequestDTO request) {
         Map<Long, Integer> quantities = new LinkedHashMap<>();
         for (OrderItemRequestDto item : request.items()) {
@@ -66,8 +67,9 @@ public class OrderServiceImpl implements OrderService {
     }
 
 
-    @Transactional
+
     @Override
+    @Transactional
     public OrderResponseDTO getById(Long id, Long userId, boolean admin) {
         Order order = orderRepository.findById(id)
                 .orElseThrow(() -> new OrderNotFoundException(id));
@@ -79,6 +81,7 @@ public class OrderServiceImpl implements OrderService {
     }
 
     @Override
+    @Transactional
     public OrderResponseDTO updateStatus(Long id, OrderStatus newStatus) {
         Order order = orderRepository.findById(id)
                 .orElseThrow(() -> new OrderNotFoundException(id));
