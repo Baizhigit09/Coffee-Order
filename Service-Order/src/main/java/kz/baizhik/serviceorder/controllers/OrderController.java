@@ -36,7 +36,7 @@ public class OrderController {
         return orderService.getMyOrders(userId, pageable);
     }
 
-    @GetMapping("{id}")
+    @GetMapping("/{id}")
     public OrderResponseDTO getById(@PathVariable Long id,
                                     @RequestHeader("X-User-Id") Long userId,
                                     @RequestHeader("X-User-Role") String role

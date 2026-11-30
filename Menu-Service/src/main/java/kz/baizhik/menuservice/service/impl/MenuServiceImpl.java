@@ -49,6 +49,7 @@ public class MenuServiceImpl implements MenuService {
     }
 
     @Override
+    @Transactional
     public DrinkResponseDTO update(Long id, DrinkRequestDTO request) {
         Drink drink = drinkRepository.findById(id)
                 .orElseThrow(() -> new DrinkNotFoundException(id));

@@ -10,7 +10,7 @@ public record OrderResponseDTO(
         Long id,
         Long userId,
         OrderStatus status,
-        BigDecimal unitPrice,
+        BigDecimal totalPrice,
         LocalDateTime createdAt,
         List<OrderItemResponseDTO> items
 ) {
